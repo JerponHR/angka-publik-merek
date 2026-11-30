@@ -1,12 +1,12 @@
 {
  "versi": 1,
- "dibuatAt": "2026-11-30T04:31:22.143Z",
+ "dibuatAt": "2026-11-30T08:56:57.695Z",
  "akun": {
   "evora:evora.circle": {
    "versi": 1,
    "merek": "evora",
    "handle": "@evora.circle",
-   "dibacaAt": "2026-11-30T04:31:18.552Z",
+   "dibacaAt": "2026-11-30T08:56:55.753Z",
    "pengikut": 1995,
    "suka": 19,
    "video": [
@@ -41,34 +41,34 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl0",
-   "dibacaAt": "2026-11-30T04:31:20.756Z",
-   "pengikut": 6929,
+   "dibacaAt": "2026-11-30T08:56:56.757Z",
+   "pengikut": 6931,
    "suka": 10800,
    "video": [
     {
      "id": "7709478807136210196",
      "terbit": "2026-11-18",
-     "tayang": 164
+     "tayang": 166
     },
     {
      "id": "7709476717777440021",
      "terbit": "2026-11-18",
-     "tayang": 252
+     "tayang": 253
     },
     {
      "id": "7709130182128373012",
      "terbit": "2026-11-17",
-     "tayang": 243
+     "tayang": 245
     },
     {
      "id": "7709130085927783700",
      "terbit": "2026-11-17",
-     "tayang": 280
+     "tayang": 283
     },
     {
      "id": "7708830066360208661",
      "terbit": "2026-11-17",
-     "tayang": 529
+     "tayang": 530
     }
    ]
   },
@@ -76,7 +76,7 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl1",
-   "dibacaAt": "2026-11-30T04:31:21.550Z",
+   "dibacaAt": "2026-11-30T08:56:57.216Z",
    "pengikut": 5559,
    "suka": 5208,
    "video": [
@@ -93,7 +93,7 @@
     {
      "id": "7712516661554728212",
      "terbit": "2026-11-26",
-     "tayang": 72
+     "tayang": 73
     },
     {
      "id": "7712516035554970932",
@@ -111,7 +111,7 @@
    "versi": 1,
    "merek": "firstclass",
    "handle": "@firstclass.tattoo",
-   "dibacaAt": "2026-11-30T04:31:22.143Z",
+   "dibacaAt": "2026-11-30T08:56:57.695Z",
    "pengikut": 10100,
    "suka": 173300,
    "video": [
@@ -123,7 +123,7 @@
     {
      "id": "7706163867293895956",
      "terbit": "2026-11-09",
-     "tayang": 1190
+     "tayang": 1191
     },
     {
      "id": "7699836034254900501",
