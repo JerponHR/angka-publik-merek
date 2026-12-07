@@ -1,12 +1,12 @@
 {
  "versi": 1,
- "dibuatAt": "2026-12-06T08:06:20.300Z",
+ "dibuatAt": "2026-12-07T04:37:03.937Z",
  "akun": {
   "evora:evora.circle": {
    "versi": 1,
    "merek": "evora",
    "handle": "@evora.circle",
-   "dibacaAt": "2026-12-06T08:06:18.603Z",
+   "dibacaAt": "2026-12-07T04:37:00.070Z",
    "pengikut": 1995,
    "suka": 19,
    "video": [
@@ -41,34 +41,34 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl0",
-   "dibacaAt": "2026-12-06T08:06:19.451Z",
-   "pengikut": 6925,
+   "dibacaAt": "2026-12-07T04:37:02.474Z",
+   "pengikut": 6928,
    "suka": 10800,
    "video": [
     {
      "id": "7715959503971306772",
      "terbit": "2026-12-06",
-     "tayang": 156
+     "tayang": 1025
     },
     {
      "id": "7715955609979440405",
      "terbit": "2026-12-06",
-     "tayang": 79
+     "tayang": 145
     },
     {
      "id": "7709478807136210196",
      "terbit": "2026-11-18",
-     "tayang": 190
+     "tayang": 209
     },
     {
      "id": "7709476717777440021",
      "terbit": "2026-11-18",
-     "tayang": 293
+     "tayang": 322
     },
     {
      "id": "7709130182128373012",
      "terbit": "2026-11-17",
-     "tayang": 273
+     "tayang": 283
     }
    ]
   },
@@ -76,34 +76,34 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl1",
-   "dibacaAt": "2026-12-06T08:06:19.855Z",
+   "dibacaAt": "2026-12-07T04:37:03.324Z",
    "pengikut": 5547,
-   "suka": 5221,
+   "suka": 5222,
    "video": [
     {
      "id": "7715099776945065237",
      "terbit": "2026-12-03",
-     "tayang": 152
+     "tayang": 159
     },
     {
      "id": "7715096297392442644",
      "terbit": "2026-12-03",
-     "tayang": 307
+     "tayang": 324
     },
     {
      "id": "7712519722864102676",
      "terbit": "2026-11-26",
-     "tayang": 171
+     "tayang": 177
     },
     {
      "id": "7712518751169580309",
      "terbit": "2026-11-26",
-     "tayang": 272
+     "tayang": 279
     },
     {
      "id": "7712516661554728212",
      "terbit": "2026-11-26",
-     "tayang": 92
+     "tayang": 96
     }
    ]
   },
@@ -111,24 +111,24 @@
    "versi": 1,
    "merek": "firstclass",
    "handle": "@firstclass.tattoo",
-   "dibacaAt": "2026-12-06T08:06:20.299Z",
+   "dibacaAt": "2026-12-07T04:37:03.937Z",
    "pengikut": 10100,
    "suka": 173500,
    "video": [
     {
      "id": "7706883759253048597",
      "terbit": "2026-11-11",
-     "tayang": 500
+     "tayang": 506
     },
     {
      "id": "7706163867293895956",
      "terbit": "2026-11-09",
-     "tayang": 1273
+     "tayang": 1298
     },
     {
      "id": "7699836034254900501",
      "terbit": "2026-10-23",
-     "tayang": 2395
+     "tayang": 2401
     },
     {
      "id": "7698704087042379028",
