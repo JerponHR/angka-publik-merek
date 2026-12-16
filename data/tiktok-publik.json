@@ -1,12 +1,12 @@
 {
  "versi": 1,
- "dibuatAt": "2026-12-15T19:49:42.520Z",
+ "dibuatAt": "2026-12-16T10:18:16.616Z",
  "akun": {
   "evora:evora.circle": {
    "versi": 1,
    "merek": "evora",
    "handle": "@evora.circle",
-   "dibacaAt": "2026-12-15T19:49:40.673Z",
+   "dibacaAt": "2026-12-16T10:18:15.365Z",
    "pengikut": 1993,
    "suka": 19,
    "video": [
@@ -41,24 +41,24 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl0",
-   "dibacaAt": "2026-12-15T19:49:41.607Z",
-   "pengikut": 6911,
+   "dibacaAt": "2026-12-16T10:18:16.121Z",
+   "pengikut": 6910,
    "suka": 10900,
    "video": [
     {
      "id": "7717277382301846804",
      "terbit": "2026-12-09",
-     "tayang": 261
+     "tayang": 267
     },
     {
      "id": "7715959503971306772",
      "terbit": "2026-12-06",
-     "tayang": 1648
+     "tayang": 1654
     },
     {
      "id": "7715955609979440405",
      "terbit": "2026-12-06",
-     "tayang": 201
+     "tayang": 203
     },
     {
      "id": "7709478807136210196",
@@ -76,34 +76,34 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl1",
-   "dibacaAt": "2026-12-15T19:49:42.076Z",
-   "pengikut": 5529,
+   "dibacaAt": "2026-12-16T10:18:16.575Z",
+   "pengikut": 5527,
    "suka": 5222,
    "video": [
     {
      "id": "7715099776945065237",
      "terbit": "2026-12-03",
-     "tayang": 198
+     "tayang": 199
     },
     {
      "id": "7715096297392442644",
      "terbit": "2026-12-03",
-     "tayang": 379
+     "tayang": 384
     },
     {
      "id": "7712519722864102676",
      "terbit": "2026-11-26",
-     "tayang": 194
+     "tayang": 196
     },
     {
      "id": "7712518751169580309",
      "terbit": "2026-11-26",
-     "tayang": 309
+     "tayang": 311
     },
     {
      "id": "7712516661554728212",
      "terbit": "2026-11-26",
-     "tayang": 113
+     "tayang": 114
     }
    ]
   },
