@@ -1,12 +1,12 @@
 {
  "versi": 1,
- "dibuatAt": "2026-12-23T03:39:34.099Z",
+ "dibuatAt": "2026-12-23T06:29:38.946Z",
  "akun": {
   "evora:evora.circle": {
    "versi": 1,
    "merek": "evora",
    "handle": "@evora.circle",
-   "dibacaAt": "2026-12-23T03:39:31.255Z",
+   "dibacaAt": "2026-12-23T06:29:36.820Z",
    "pengikut": 1994,
    "suka": 19,
    "video": [
@@ -41,8 +41,8 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl0",
-   "dibacaAt": "2026-12-23T03:39:31.985Z",
-   "pengikut": 6900,
+   "dibacaAt": "2026-12-23T06:29:37.824Z",
+   "pengikut": 6902,
    "suka": 10900,
    "video": [
     {
@@ -53,12 +53,12 @@
     {
      "id": "7715959503971306772",
      "terbit": "2026-12-06",
-     "tayang": 1725
+     "tayang": 1726
     },
     {
      "id": "7715955609979440405",
      "terbit": "2026-12-06",
-     "tayang": 220
+     "tayang": 221
     },
     {
      "id": "7709478807136210196",
@@ -76,7 +76,7 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl1",
-   "dibacaAt": "2026-12-23T03:39:33.192Z",
+   "dibacaAt": "2026-12-23T06:29:38.369Z",
    "pengikut": 5512,
    "suka": 5222,
    "video": [
@@ -111,14 +111,14 @@
    "versi": 1,
    "merek": "firstclass",
    "handle": "@firstclass.tattoo",
-   "dibacaAt": "2026-12-23T03:39:34.099Z",
+   "dibacaAt": "2026-12-23T06:29:38.946Z",
    "pengikut": 10100,
    "suka": 173900,
    "video": [
     {
      "id": "7716952874210757908",
      "terbit": "2026-12-08",
-     "tayang": 218
+     "tayang": 221
     },
     {
      "id": "7706883759253048597",
