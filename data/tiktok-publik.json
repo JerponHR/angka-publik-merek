@@ -1,12 +1,12 @@
 {
  "versi": 1,
- "dibuatAt": "2026-12-23T06:29:38.946Z",
+ "dibuatAt": "2026-12-24T03:42:25.899Z",
  "akun": {
   "evora:evora.circle": {
    "versi": 1,
    "merek": "evora",
    "handle": "@evora.circle",
-   "dibacaAt": "2026-12-23T06:29:36.820Z",
+   "dibacaAt": "2026-12-24T03:42:24.454Z",
    "pengikut": 1994,
    "suka": 19,
    "video": [
@@ -76,19 +76,19 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl1",
-   "dibacaAt": "2026-12-23T06:29:38.369Z",
+   "dibacaAt": "2026-12-24T03:42:25.771Z",
    "pengikut": 5512,
    "suka": 5222,
    "video": [
     {
      "id": "7715099776945065237",
      "terbit": "2026-12-03",
-     "tayang": 219
+     "tayang": 220
     },
     {
      "id": "7715096297392442644",
      "terbit": "2026-12-03",
-     "tayang": 416
+     "tayang": 417
     },
     {
      "id": "7712519722864102676",
