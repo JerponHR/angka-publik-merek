@@ -1,9 +1,11 @@
-# Tiap hari 06.41 dan 07.41 WIB (23.41 dan 00.41 UTC): ambil halaman publik TikTok tiap akun merek tanpa login dan simpan
+# Pembaca laporan menerima angka sejak pukul 21.00 WIB sehari sebelumnya.
+# Ambil data pada 21.41 dan 07.41 WIB (14.41 dan 00.41 UTC) untuk mengantisipasi keterlambatan GitHub.
+# Baca halaman publik TikTok tanpa masuk ke akun dan simpan
 # hasilnya di data/tiktok-publik.json. Worker laporan membaca berkas itu. Tidak memakai token atau rahasia apa pun.
 name: TikTok publik ke laporan
 on:
   schedule:
-    - cron: '41 23 * * *'
+    - cron: '41 14 * * *'
     - cron: '41 0 * * *'
   workflow_dispatch: {}
 # Jalan jadwal dan jalan tangan bersamaan tidak boleh saling menimpa git push (non-fast-forward).
