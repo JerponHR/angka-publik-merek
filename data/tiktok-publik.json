@@ -1,13 +1,13 @@
 {
  "versi": 1,
- "dibuatAt": "2026-12-28T07:20:15.006Z",
+ "dibuatAt": "2026-12-28T23:56:54.813Z",
  "akun": {
   "evora:evora.circle": {
    "versi": 1,
    "merek": "evora",
    "handle": "@evora.circle",
-   "dibacaAt": "2026-12-27T19:06:54.202Z",
-   "pengikut": 1994,
+   "dibacaAt": "2026-12-28T23:56:52.747Z",
+   "pengikut": 1993,
    "suka": 19,
    "video": [
     {
@@ -41,29 +41,29 @@
    "versi": 1,
    "merek": "pokebawl",
    "handle": "@pokebawl0",
-   "dibacaAt": "2026-12-28T07:20:14.443Z",
-   "pengikut": 6894,
+   "dibacaAt": "2026-12-28T23:56:54.047Z",
+   "pengikut": 6892,
    "suka": 10900,
    "video": [
     {
      "id": "7722888973143559445",
      "terbit": "2026-12-24",
-     "tayang": 166
+     "tayang": 172
     },
     {
      "id": "7717277382301846804",
      "terbit": "2026-12-09",
-     "tayang": 347
+     "tayang": 349
     },
     {
      "id": "7715959503971306772",
      "terbit": "2026-12-06",
-     "tayang": 1759
+     "tayang": 1760
     },
     {
      "id": "7715955609979440405",
      "terbit": "2026-12-06",
-     "tayang": 227
+     "tayang": 229
     },
     {
      "id": "7709478807136210196",
@@ -111,34 +111,34 @@
    "versi": 1,
    "merek": "firstclass",
    "handle": "@firstclass.tattoo",
-   "dibacaAt": "2026-12-26T19:04:55.457Z",
+   "dibacaAt": "2026-12-28T23:56:54.813Z",
    "pengikut": 10100,
-   "suka": 173900,
+   "suka": 174000,
    "video": [
+    {
+     "id": "7723910463544773909",
+     "terbit": "2026-12-27",
+     "tayang": 97
+    },
     {
      "id": "7716952874210757908",
      "terbit": "2026-12-08",
-     "tayang": 233
+     "tayang": 244
     },
     {
      "id": "7706883759253048597",
      "terbit": "2026-11-11",
-     "tayang": 572
+     "tayang": 580
     },
     {
      "id": "7706163867293895956",
      "terbit": "2026-11-09",
-     "tayang": 1386
+     "tayang": 1392
     },
     {
      "id": "7699836034254900501",
      "terbit": "2026-10-23",
-     "tayang": 2444
-    },
-    {
-     "id": "7698704087042379028",
-     "terbit": "2026-10-20",
-     "tayang": 778
+     "tayang": 2449
     }
    ]
   }
